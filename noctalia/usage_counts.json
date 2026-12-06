@@ -1,0 +1,32 @@
+{
+  "Applications": {
+    "/home/arch/.local/share/applications/com.anthropic.Claude.desktop": 10,
+    "/home/arch/.local/share/applications/paradiselauncher.desktop": 2,
+    "/usr/share/applications/AmneziaVPN.desktop": 2,
+    "/usr/share/applications/Happ.desktop": 55,
+    "/usr/share/applications/bitwarden.desktop": 2,
+    "/usr/share/applications/com.microsoft.VSCode.desktop": 18,
+    "/usr/share/applications/obsidian.desktop": 3,
+    "/usr/share/applications/onlyoffice-desktopeditors.desktop": 8,
+    "/usr/share/applications/org.kde.dolphin.desktop": 2,
+    "/usr/share/applications/org.kde.krita.desktop": 1,
+    "/usr/share/applications/org.telegram.desktop.desktop": 1,
+    "/usr/share/applications/qalculate-gtk.desktop": 2,
+    "/usr/share/applications/ru.linux_gaming.PortProton.desktop": 2,
+    "/usr/share/applications/steam.desktop": 3,
+    "/usr/share/applications/vesktop.desktop": 3,
+    "/usr/share/applications/virtualbox.desktop": 7
+  },
+  "Emoji": {
+    "emoji-♥️": 1
+  },
+  "Panels": {
+    "tray-drawer": 1
+  },
+  "Wallpaper": {
+    "/home/arch/Pictures/avatar.jpg": 1,
+    "/home/arch/Pictures/gowall/cluts/arcdark_46544a3052c07f24.png": 1,
+    "/home/arch/Pictures/gowall/paper.jpeg": 3,
+    "/home/arch/Pictures/pusheen_unicorn.jpg": 1
+  }
+}
